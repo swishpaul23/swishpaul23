@@ -13,7 +13,7 @@
 ## 👤 About Me
 
 - 💻 Active software developer with **SFU Blueprint**
-- 🎓 Undergraduate in **BBA Finance @ SFU**
+- 🎓 Undergraduate in **BBA Finance + Minor in Comp Sci@ SFU**
 - 🤖 Focused on **FinTech**, **quantitative development**, and **AI/ML engineering**
 - 🏀 Been playing competitive basketball for a decade
 - 📍 Based in Vancouver, BC
